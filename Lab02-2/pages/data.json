@@ -1,0 +1,17 @@
+{
+    "chart_title": "Coding Subjects per day",
+    "data_points": [
+        {
+            "label": "CS 1301",
+            "value": 2
+        },
+        {
+            "label": "CS 1331",
+            "value": 3
+        },
+        {
+            "label": "CS 1332",
+            "value": 5
+        }
+    ]
+}
